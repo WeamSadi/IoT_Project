@@ -1,6 +1,10 @@
 ## XXXXX Project by :  
+  Weam Saadi
+  Bashar Saadi
+  Ameer Shamali
   
 ## Details about the project
+  Smart Postbox
  
 ## Folder description :
 * ESP32: source code for the esp side (firmware).
