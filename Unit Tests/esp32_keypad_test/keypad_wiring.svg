@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="820" viewBox="0 0 760 820" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="760" height="820" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">ESP32 DevKit (30-pin) + 3x4 keypad wiring</text>
+  <text x="380" y="52" text-anchor="middle" font-size="13" fill="#555">Board held like your photo: USB connector at the TOP</text>
+
+  <!-- USB -->
+  <rect x="300" y="70" width="80" height="34" rx="4" fill="#bbb" stroke="#666"/>
+  <text x="340" y="92" text-anchor="middle" font-size="12" fill="#222">USB</text>
+
+  <!-- Board -->
+  <rect x="230" y="100" width="220" height="560" rx="10" fill="#1d1d1d" stroke="#000"/>
+  <rect x="285" y="560" width="110" height="85" rx="4" fill="#9a9a9a"/>
+  <text x="340" y="608" text-anchor="middle" font-size="12" fill="#222">ESP32 module</text>
+
+  <!-- Left pins (from top): 3V3 GND D15 D2 D4 RX2 TX2 D5 D18 D19 D21 RX0 TX0 D22 D23 -->
+  <g font-size="12" fill="#ddd">
+    <g id="L">
+      <circle cx="248" cy="130" r="6" fill="#d4af37"/><text x="262" y="134">3V3</text>
+      <circle cx="248" cy="165" r="6" fill="#d4af37"/><text x="262" y="169">GND</text>
+      <circle cx="248" cy="200" r="6" fill="#d4af37"/><text x="262" y="204">D15</text>
+      <circle cx="248" cy="235" r="6" fill="#d4af37"/><text x="262" y="239">D2</text>
+      <circle cx="248" cy="270" r="6" fill="#d4af37"/><text x="262" y="274">D4</text>
+      <circle cx="248" cy="305" r="6" fill="#d4af37"/><text x="262" y="309">RX2</text>
+      <circle cx="248" cy="340" r="6" fill="#d4af37"/><text x="262" y="344">TX2</text>
+      <circle cx="248" cy="375" r="6" fill="#d4af37"/><text x="262" y="379">D5</text>
+      <circle cx="248" cy="410" r="6" fill="#d4af37"/><text x="262" y="414">D18</text>
+      <circle cx="248" cy="445" r="6" fill="#d4af37"/><text x="262" y="449">D19</text>
+      <circle cx="248" cy="480" r="6" fill="#d4af37"/><text x="262" y="484">D21</text>
+      <circle cx="248" cy="515" r="6" fill="#d4af37"/><text x="262" y="519">RX0</text>
+      <circle cx="248" cy="550" r="6" fill="#d4af37"/><text x="262" y="554">TX0</text>
+      <circle cx="248" cy="585" r="6" fill="#d4af37"/><text x="262" y="589">D22</text>
+      <circle cx="248" cy="620" r="6" fill="#d4af37"/><text x="262" y="624">D23</text>
+    </g>
+  </g>
+
+  <!-- Right pins (from top): VIN GND D13 D12 D14 D27 D26 D25 D33 D32 D35 D34 VN VP EN -->
+  <g font-size="12" fill="#ddd" text-anchor="end">
+    <circle cx="432" cy="130" r="6" fill="#d4af37"/><text x="418" y="134">VIN</text>
+    <circle cx="432" cy="165" r="6" fill="#d4af37"/><text x="418" y="169">GND</text>
+    <circle cx="432" cy="200" r="6" fill="#d4af37"/><text x="418" y="204">D13</text>
+    <circle cx="432" cy="235" r="8" fill="#ff5a36"/><text x="418" y="239" fill="#fff" font-weight="bold">D12</text>
+    <circle cx="432" cy="270" r="8" fill="#ff5a36"/><text x="418" y="274" fill="#fff" font-weight="bold">D14</text>
+    <circle cx="432" cy="305" r="8" fill="#ff5a36"/><text x="418" y="309" fill="#fff" font-weight="bold">D27</text>
+    <circle cx="432" cy="340" r="8" fill="#ff5a36"/><text x="418" y="344" fill="#fff" font-weight="bold">D26</text>
+    <circle cx="432" cy="375" r="8" fill="#ff5a36"/><text x="418" y="379" fill="#fff" font-weight="bold">D25</text>
+    <circle cx="432" cy="410" r="8" fill="#ff5a36"/><text x="418" y="414" fill="#fff" font-weight="bold">D33</text>
+    <circle cx="432" cy="445" r="8" fill="#ff5a36"/><text x="418" y="449" fill="#fff" font-weight="bold">D32</text>
+    <circle cx="432" cy="480" r="6" fill="#d4af37"/><text x="418" y="484">D35</text>
+    <circle cx="432" cy="515" r="6" fill="#d4af37"/><text x="418" y="519">D34</text>
+    <circle cx="432" cy="550" r="6" fill="#d4af37"/><text x="418" y="554">VN</text>
+    <circle cx="432" cy="585" r="6" fill="#d4af37"/><text x="418" y="589">VP</text>
+    <circle cx="432" cy="620" r="6" fill="#d4af37"/><text x="418" y="624">EN</text>
+  </g>
+
+  <!-- Wires to keypad -->
+  <g stroke-width="4" fill="none">
+    <path d="M440 235 H560" stroke="#8e44ad"/>
+    <path d="M440 270 H560" stroke="#2980b9"/>
+    <path d="M440 305 H560" stroke="#16a085"/>
+    <path d="M440 340 H560" stroke="#27ae60"/>
+    <path d="M440 375 H560" stroke="#f39c12"/>
+    <path d="M440 410 H560" stroke="#d35400"/>
+    <path d="M440 445 H560" stroke="#c0392b"/>
+  </g>
+  <g font-size="13" fill="#222">
+    <text x="570" y="240">wire 7  (keypad col 3)</text>
+    <text x="570" y="275">wire 6  (keypad col 2)</text>
+    <text x="570" y="310">wire 5  (keypad col 1)</text>
+    <text x="570" y="345">wire 4  (keypad row 4)</text>
+    <text x="570" y="380">wire 3  (keypad row 3)</text>
+    <text x="570" y="415">wire 2  (keypad row 2)</text>
+    <text x="570" y="450">wire 1  (keypad row 1)</text>
+  </g>
+
+  <!-- Keypad -->
+  <g transform="translate(560,480)">
+    <rect x="0" y="0" width="160" height="200" rx="8" fill="#eee" stroke="#555"/>
+    <g font-size="18" text-anchor="middle" fill="#222">
+      <text x="35" y="40">1</text><text x="80" y="40">2</text><text x="125" y="40">3</text>
+      <text x="35" y="85">4</text><text x="80" y="85">5</text><text x="125" y="85">6</text>
+      <text x="35" y="130">7</text><text x="80" y="130">8</text><text x="125" y="130">9</text>
+      <text x="35" y="175">*</text><text x="80" y="175">0</text><text x="125" y="175">#</text>
+    </g>
+  </g>
+  <text x="640" y="700" text-anchor="middle" font-size="12" fill="#555">wires counted left to right</text>
+  <text x="640" y="716" text-anchor="middle" font-size="12" fill="#555">with keypad face up</text>
+
+  <!-- Notes -->
+  <g font-size="13" fill="#222">
+    <text x="30" y="700">On the breadboard: each pin sits in a numbered row.</text>
+    <text x="30" y="720">Put each wire in a free hole of the SAME row, same side as the pin.</text>
+    <text x="30" y="740">Red pins = the 7 to use (D12 nearest USB, D32 farthest).</text>
+    <text x="30" y="760">Check the printed labels on YOUR board - pin order can differ.</text>
+  </g>
+</svg>
